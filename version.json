@@ -1,0 +1,10 @@
+{
+  "version": "1.10.0",
+  "notes": [
+    "Nueva sección Wrestling: WWE, AEW, AAA y ROH, con shows próximos y pasados, sin spoilers.",
+    "Los shows se buscan en tus fuentes, igual que los partidos.",
+    "Las actualizaciones llegan solas desde esta versión."
+  ],
+  "apk": "ATV_SPORTS-1.10.0.apk",
+  "sha256": "c9ce4a4a3f0523271d26b41b87460d9c39039eeb5cb9690f9723a0ffbef53e9e"
+}
