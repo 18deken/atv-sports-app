@@ -1,10 +1,11 @@
 {
-  "version": "1.10.0",
+  "version": "1.10.1",
   "notes": [
-    "Nueva sección Wrestling: WWE, AEW, AAA y ROH, con shows próximos y pasados, sin spoilers.",
-    "Los shows se buscan en tus fuentes, igual que los partidos.",
-    "Las actualizaciones llegan solas desde esta versión."
+    "Wrestling: ahora busca Raw, SmackDown y los demás en Series, y los PPV en Películas.",
+    "Pide a tus addons el episodio exacto, igual que Stremio.",
+    "Nuevo botón: Buscar en mis fuentes.",
+    "Avisa cuando un addon solo ofrece P2P."
   ],
-  "apk": "ATV_SPORTS-1.10.0.apk",
-  "sha256": "c9ce4a4a3f0523271d26b41b87460d9c39039eeb5cb9690f9723a0ffbef53e9e"
+  "apk": "ATV_SPORTS-1.10.1.apk",
+  "sha256": "41c4fee57bd46b9bf16aeeb8414eca49dace5192c42d54f0772ae95fae24a227"
 }
