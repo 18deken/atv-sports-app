@@ -1,11 +1,10 @@
 {
-  "version": "1.10.1",
+  "version": "1.12.0",
   "notes": [
-    "Wrestling: ahora busca Raw, SmackDown y los demás en Series, y los PPV en Películas.",
-    "Pide a tus addons el episodio exacto, igual que Stremio.",
-    "Nuevo botón: Buscar en mis fuentes.",
-    "Avisa cuando un addon solo ofrece P2P."
+    "Diseño nuevo para la TV: menú lateral y pantallas de Inicio, Partidos, Posiciones, Wrestling y En vivo.",
+    "En la TV: Buscar encuentra partidos y lo que hay en tus fuentes.",
+    "TorBox: reproduce los torrents de tus addons. Pon tu API Key en Ajustes."
   ],
-  "apk": "ATV_SPORTS-1.10.1.apk",
-  "sha256": "41c4fee57bd46b9bf16aeeb8414eca49dace5192c42d54f0772ae95fae24a227"
+  "apk": "ATV_SPORTS-1.12.0.apk",
+  "sha256": "3816104e346b0bced08df8898eb055571f74ba0f37d7866b8a4f0bbb798204f4"
 }
